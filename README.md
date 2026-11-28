@@ -37,6 +37,7 @@ Currently working on:
 - Queue-based tree traversal
 - Binary tree depth and recursive relationships
 - Binary tree diameter
+- Binary tree inversion
 - Recursion base cases
 - Time and auxiliary-space analysis
 - Independent implementation
@@ -46,20 +47,40 @@ Currently working on:
 
 ---
 
-## Recent Progress — November 26, 2026
+## Recent Progress — November 28, 2026
 
 ### Binary Trees
 
-- Independently reconstructed the maximum-depth recursion pattern.
-- Implemented Binary Tree Diameter using recursive height calculation.
-- Used a shared maximum-diameter value to track the best path across the tree.
-- Tested the diameter implementation on a binary tree.
-- Solved and accepted LeetCode 543 — Diameter of Binary Tree.
+- Learned and implemented the binary tree inversion recursion pattern.
+- Used recursive structural transformation to swap the left and right subtrees at every node.
+- Handled the `nullptr` base case.
+- Preserved child pointers before swapping them.
+- Recursively inverted both resulting subtrees.
+- Tested empty, single-node, and skewed tree cases.
+- Solved and accepted LeetCode 226 — Invert Binary Tree.
+- Verified the solution against 77/77 tests.
 
 ### Pattern Retention
 
-- Reviewed Binary Search and independently implemented the search-space reduction approach.
-- Solved and accepted LeetCode 704 — Binary Search.
+- Revisited the Climbing Stairs dynamic programming pattern.
+- Reconstructed the recurrence:
+  `dp[n] = dp[n-1] + dp[n-2]`.
+- Reviewed the base cases and corrected the `dp[0]` interpretation.
+- Verified the recurrence through small examples.
+
+### Current Tree Recursion Patterns
+
+```text
+Maximum Depth
+    ↓
+Height-based recursion
+    ↓
+Binary Tree Diameter
+    ↓
+Structural recursion
+    ↓
+Binary Tree Inversion
+```
 
 ### Traversal Patterns
 
@@ -128,6 +149,7 @@ Patterns practised include:
 - Level order / BFS
 - Tree depth recursion
 - Binary tree diameter
+- Binary tree inversion
 
 ---
 
