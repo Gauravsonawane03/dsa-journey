@@ -38,6 +38,7 @@ Currently working on:
 - Binary tree depth and recursive relationships
 - Binary tree diameter
 - Binary tree inversion
+- Lowest Common Ancestor recursion
 - Recursion base cases
 - Time and auxiliary-space analysis
 - Independent implementation
@@ -47,26 +48,24 @@ Currently working on:
 
 ---
 
-## Recent Progress — November 28, 2026
+## Recent Progress — November 29, 2026
 
 ### Binary Trees
 
-- Learned and implemented the binary tree inversion recursion pattern.
-- Used recursive structural transformation to swap the left and right subtrees at every node.
-- Handled the `nullptr` base case.
-- Preserved child pointers before swapping them.
-- Recursively inverted both resulting subtrees.
-- Tested empty, single-node, and skewed tree cases.
-- Solved and accepted LeetCode 226 — Invert Binary Tree.
-- Verified the solution against 77/77 tests.
+- Learned the Lowest Common Ancestor recursion pattern.
+- Derived the recursive cases for `nullptr`, target nodes, and results from left and right subtrees.
+- Implemented Lowest Common Ancestor independently.
+- Applied the pattern to LeetCode 236 — Lowest Common Ancestor of a Binary Tree.
+- Accepted on LeetCode with 33/33 tests.
+- Reviewed important edge cases including empty trees, target nodes at the root, nodes in different subtrees, and ancestor-descendant relationships.
 
 ### Pattern Retention
 
-- Revisited the Climbing Stairs dynamic programming pattern.
-- Reconstructed the recurrence:
-  `dp[n] = dp[n-1] + dp[n-2]`.
-- Reviewed the base cases and corrected the `dp[0]` interpretation.
-- Verified the recurrence through small examples.
+- Revisited Best Time to Buy and Sell Stock.
+- Recalled the one-pass running-minimum pattern.
+- Maintained the minimum price seen so far and maximum profit achieved.
+- Reviewed the requirement that the buy price must occur before the sell price.
+- Reviewed the O(n) time and O(1) auxiliary-space approach.
 
 ### Current Tree Recursion Patterns
 
@@ -80,6 +79,8 @@ Binary Tree Diameter
 Structural recursion
     ↓
 Binary Tree Inversion
+    ↓
+Lowest Common Ancestor
 ```
 
 ### Traversal Patterns
@@ -150,6 +151,7 @@ Patterns practised include:
 - Tree depth recursion
 - Binary tree diameter
 - Binary tree inversion
+- Lowest Common Ancestor
 
 ---
 
