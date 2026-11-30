@@ -39,6 +39,7 @@ Currently working on:
 - Binary tree diameter
 - Binary tree inversion
 - Lowest Common Ancestor recursion
+- Path Sum recursion
 - Recursion base cases
 - Time and auxiliary-space analysis
 - Independent implementation
@@ -48,24 +49,26 @@ Currently working on:
 
 ---
 
-## Recent Progress — November 29, 2026
+## Recent Progress — November 30, 2026
 
 ### Binary Trees
 
-- Learned the Lowest Common Ancestor recursion pattern.
-- Derived the recursive cases for `nullptr`, target nodes, and results from left and right subtrees.
-- Implemented Lowest Common Ancestor independently.
-- Applied the pattern to LeetCode 236 — Lowest Common Ancestor of a Binary Tree.
-- Accepted on LeetCode with 33/33 tests.
-- Reviewed important edge cases including empty trees, target nodes at the root, nodes in different subtrees, and ancestor-descendant relationships.
+- Learned the Path Sum recursion pattern.
+- Used the remaining-sum state while recursively traversing the tree.
+- Identified the leaf-node condition for completing a root-to-leaf path.
+- Implemented the recursive left/right subtree search independently.
+- Applied the pattern to LeetCode 112 — Path Sum.
+- Accepted on LeetCode with 118/118 tests.
+- Reviewed the importance of checking `nullptr` before accessing node values and returning recursive results correctly.
 
 ### Pattern Retention
 
-- Revisited Best Time to Buy and Sell Stock.
-- Recalled the one-pass running-minimum pattern.
-- Maintained the minimum price seen so far and maximum profit achieved.
-- Reviewed the requirement that the buy price must occur before the sell price.
-- Reviewed the O(n) time and O(1) auxiliary-space approach.
+- Revisited Binary Search.
+- Reconstructed the binary search approach independently from memory.
+- Used the sorted-array property to eliminate half of the search space.
+- Reviewed the `low`, `high`, and `mid` boundaries and target comparison cases.
+- Applied the pattern to LeetCode 704 — Binary Search.
+- Accepted on LeetCode with 47/47 tests.
 
 ### Current Tree Recursion Patterns
 
@@ -81,6 +84,8 @@ Structural recursion
 Binary Tree Inversion
     ↓
 Lowest Common Ancestor
+    ↓
+Path Sum
 ```
 
 ### Traversal Patterns
@@ -152,6 +157,7 @@ Patterns practised include:
 - Binary tree diameter
 - Binary tree inversion
 - Lowest Common Ancestor
+- Path Sum
 
 ---
 
