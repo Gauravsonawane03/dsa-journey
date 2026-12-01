@@ -40,6 +40,8 @@ Currently working on:
 - Binary tree inversion
 - Lowest Common Ancestor recursion
 - Path Sum recursion
+- Balanced Binary Tree
+- Symmetric Tree
 - Recursion base cases
 - Time and auxiliary-space analysis
 - Independent implementation
@@ -49,26 +51,21 @@ Currently working on:
 
 ---
 
-## Recent Progress — November 30, 2026
+## Recent Progress — December 1, 2026
 
 ### Binary Trees
 
-- Learned the Path Sum recursion pattern.
-- Used the remaining-sum state while recursively traversing the tree.
-- Identified the leaf-node condition for completing a root-to-leaf path.
-- Implemented the recursive left/right subtree search independently.
-- Applied the pattern to LeetCode 112 — Path Sum.
-- Accepted on LeetCode with 118/118 tests.
-- Reviewed the importance of checking `nullptr` before accessing node values and returning recursive results correctly.
+- Implemented the bottom-up recursion pattern for checking tree balance.
+- Used subtree height to determine whether each node is balanced.
+- Used `-1` as a sentinel value to propagate an unbalanced subtree.
+- Applied the pattern to LeetCode 110 — Balanced Binary Tree.
+- Accepted on LeetCode.
 
-### Pattern Retention
-
-- Revisited Binary Search.
-- Reconstructed the binary search approach independently from memory.
-- Used the sorted-array property to eliminate half of the search space.
-- Reviewed the `low`, `high`, and `mid` boundaries and target comparison cases.
-- Applied the pattern to LeetCode 704 — Binary Search.
-- Accepted on LeetCode with 47/47 tests.
+- Implemented the mirror-recursion pattern for checking tree symmetry.
+- Compared corresponding nodes from the left and right subtrees.
+- Used mirrored child comparisons: left-left with right-right, and left-right with right-left.
+- Applied the pattern to LeetCode 101 — Symmetric Tree.
+- Accepted on LeetCode.
 
 ### Current Tree Recursion Patterns
 
@@ -86,6 +83,10 @@ Binary Tree Inversion
 Lowest Common Ancestor
     ↓
 Path Sum
+    ↓
+Balanced Binary Tree
+    ↓
+Symmetric Tree
 ```
 
 ### Traversal Patterns
@@ -158,6 +159,8 @@ Patterns practised include:
 - Binary tree inversion
 - Lowest Common Ancestor
 - Path Sum
+- Balanced Binary Tree
+- Symmetric Tree
 
 ---
 
