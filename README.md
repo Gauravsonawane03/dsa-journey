@@ -25,21 +25,24 @@ DSA/
 
 ## Current Focus
 
-**Binary Trees, Recursion & Traversal Patterns**
+**Binary Search Trees, Recursion & Tree Traversal Patterns**
 
 Currently working on:
 
 - Binary tree fundamentals
-- TreeNode representation using pointers
-- Recursive tree traversal
-- Preorder, inorder & postorder traversal
+- Binary Search Tree fundamentals
+- BST ordering invariant
+- BST search
+- BST insertion
+- Inorder traversal and sorted-order property
+- Binary tree traversal
 - Level order traversal using BFS
 - Queue-based tree traversal
 - Binary tree depth and recursive relationships
 - Binary tree diameter
 - Binary tree inversion
-- Lowest Common Ancestor recursion
-- Path Sum recursion
+- Lowest Common Ancestor
+- Path Sum
 - Balanced Binary Tree
 - Symmetric Tree
 - Recursion base cases
@@ -51,7 +54,59 @@ Currently working on:
 
 ---
 
-## Recent Progress — December 1, 2026
+## Recent Progress — December 2, 2026
+
+### Binary Search Trees
+
+- Learned the fundamental Binary Search Tree ordering invariant.
+- Established that for every node, values in the left subtree are smaller and values in the right subtree are greater.
+- Understood that the BST ordering property applies to entire subtrees, not only immediate children.
+- Derived the BST search pattern:
+  - Target smaller than current node → search left.
+  - Target greater than current node → search right.
+  - Target equal to current node → found.
+  - `nullptr` → not found.
+- Understood why BST search can discard an entire subtree at each comparison.
+- Applied the recursive search pattern to LeetCode 700 — Search in a Binary Search Tree.
+- Implemented recursive result propagation using `TreeNode*`.
+- Accepted on LeetCode.
+- Implemented recursive insertion into a BST.
+- Applied the insertion pattern to LeetCode 701 — Insert into a Binary Search Tree.
+- Understood how the newly created node is returned through recursion and reconnected to its parent.
+- Accepted on LeetCode.
+- Connected inorder traversal with the BST ordering invariant.
+- Established that inorder traversal of a valid BST produces values in sorted ascending order.
+- Reviewed BST search and insertion complexity as a function of tree height.
+- Understood that a balanced BST has approximately `O(log n)` height, while a completely skewed BST can have `O(n)` height.
+- Reviewed why BST search is more efficient than searching an unrestricted binary tree when the BST remains reasonably balanced.
+
+### BST Pattern
+
+```text
+BST Ordering Invariant
+        ↓
+Compare target with current node
+        ↓
+Smaller → Left
+Greater → Right
+Equal → Found
+        ↓
+Discard the opposite subtree
+        ↓
+O(h) search / insertion
+        ↓
+Balanced tree → O(log n)
+Skewed tree   → O(n)
+```
+
+### LeetCode
+
+- **700 — Search in a Binary Search Tree**
+- **701 — Insert into a Binary Search Tree**
+
+---
+
+## Previous Progress — December 1, 2026
 
 ### Binary Trees
 
@@ -67,29 +122,9 @@ Currently working on:
 - Applied the pattern to LeetCode 101 — Symmetric Tree.
 - Accepted on LeetCode.
 
-### Current Tree Recursion Patterns
+---
 
-```text
-Maximum Depth
-    ↓
-Height-based recursion
-    ↓
-Binary Tree Diameter
-    ↓
-Structural recursion
-    ↓
-Binary Tree Inversion
-    ↓
-Lowest Common Ancestor
-    ↓
-Path Sum
-    ↓
-Balanced Binary Tree
-    ↓
-Symmetric Tree
-```
-
-### Traversal Patterns
+## Traversal Patterns
 
 ```text
 Preorder:    Root → Left → Right
@@ -161,6 +196,11 @@ Patterns practised include:
 - Path Sum
 - Balanced Binary Tree
 - Symmetric Tree
+- Binary Search Tree
+- BST search
+- BST insertion
+- BST ordering invariant
+- Inorder traversal of BST
 
 ---
 
