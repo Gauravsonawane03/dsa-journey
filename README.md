@@ -34,6 +34,7 @@ Currently working on:
 - BST ordering invariant
 - BST search
 - BST insertion
+- BST validation
 - Inorder traversal and sorted-order property
 - Binary tree traversal
 - Level order traversal using BFS
@@ -54,73 +55,55 @@ Currently working on:
 
 ---
 
-## Recent Progress — December 2, 2026
+## Recent Progress — December 3, 2026
 
-### Binary Search Trees
+### Binary Search Trees — Validation
 
-- Learned the fundamental Binary Search Tree ordering invariant.
-- Established that for every node, values in the left subtree are smaller and values in the right subtree are greater.
-- Understood that the BST ordering property applies to entire subtrees, not only immediate children.
-- Derived the BST search pattern:
-  - Target smaller than current node → search left.
-  - Target greater than current node → search right.
-  - Target equal to current node → found.
-  - `nullptr` → not found.
-- Understood why BST search can discard an entire subtree at each comparison.
-- Applied the recursive search pattern to LeetCode 700 — Search in a Binary Search Tree.
-- Implemented recursive result propagation using `TreeNode*`.
-- Accepted on LeetCode.
-- Implemented recursive insertion into a BST.
-- Applied the insertion pattern to LeetCode 701 — Insert into a Binary Search Tree.
-- Understood how the newly created node is returned through recursion and reconnected to its parent.
-- Accepted on LeetCode.
-- Connected inorder traversal with the BST ordering invariant.
-- Established that inorder traversal of a valid BST produces values in sorted ascending order.
-- Reviewed BST search and insertion complexity as a function of tree height.
-- Understood that a balanced BST has approximately `O(log n)` height, while a completely skewed BST can have `O(n)` height.
-- Reviewed why BST search is more efficient than searching an unrestricted binary tree when the BST remains reasonably balanced.
+- Reviewed why inorder traversal of a valid BST produces values in sorted ascending order.
+- Understood why checking only immediate children is insufficient for validating a BST.
+- Identified how a deep node can satisfy its parent relationship while violating a constraint imposed by an ancestor.
+- Learned the valid-range approach for BST validation.
+- Used the condition `min < node->val < max` to validate each node.
+- Understood how valid ranges are updated during recursion:
+  - Left subtree → `(min, node->val)`
+  - Right subtree → `(node->val, max)`
+- Understood that ancestor constraints must be carried through the recursive calls.
+- Implemented recursive BST validation using lower and upper bounds.
+- Used strict inequalities so duplicate values are treated as invalid.
+- Applied the range-validation approach to LeetCode 98 — Validate Binary Search Tree.
+- Successfully passed the LeetCode test cases.
+- Tested key edge cases:
+  - Single node
+  - `nullptr`
+  - Valid multi-level BST
+  - Deep subtree violation
+  - Duplicate values
+  - Skewed BST
+- Analyzed the solution as `O(n)` time and `O(h)` auxiliary space, where `h` is the tree height.
+- Added the solution to the `LeetCode` directory.
 
-### BST Pattern
+### BST Validation Pattern
 
 ```text
-BST Ordering Invariant
-        ↓
-Compare target with current node
-        ↓
-Smaller → Left
-Greater → Right
-Equal → Found
-        ↓
-Discard the opposite subtree
-        ↓
-O(h) search / insertion
-        ↓
-Balanced tree → O(log n)
-Skewed tree   → O(n)
+BST Validation
+       ↓
+Carry valid range for each node
+       ↓
+Check min < node->val < max
+       ↓
+Left  → (min, node->val)
+Right → (node->val, max)
+       ↓
+Validate both subtrees
+       ↓
+Detect deep ancestor violations
+       ↓
+O(n) time / O(h) auxiliary space
 ```
 
 ### LeetCode
 
-- **700 — Search in a Binary Search Tree**
-- **701 — Insert into a Binary Search Tree**
-
----
-
-## Previous Progress — December 1, 2026
-
-### Binary Trees
-
-- Implemented the bottom-up recursion pattern for checking tree balance.
-- Used subtree height to determine whether each node is balanced.
-- Used `-1` as a sentinel value to propagate an unbalanced subtree.
-- Applied the pattern to LeetCode 110 — Balanced Binary Tree.
-- Accepted on LeetCode.
-
-- Implemented the mirror-recursion pattern for checking tree symmetry.
-- Compared corresponding nodes from the left and right subtrees.
-- Used mirrored child comparisons: left-left with right-right, and left-right with right-left.
-- Applied the pattern to LeetCode 101 — Symmetric Tree.
-- Accepted on LeetCode.
+- **98 — Validate Binary Search Tree**
 
 ---
 
@@ -201,6 +184,8 @@ Patterns practised include:
 - BST insertion
 - BST ordering invariant
 - Inorder traversal of BST
+- BST validation
+- Recursive range validation
 
 ---
 
