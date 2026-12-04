@@ -35,8 +35,9 @@ Currently working on:
 - BST search
 - BST insertion
 - BST validation
+- Kth smallest element in a BST
 - Inorder traversal and sorted-order property
-- Binary tree traversal
+- Recursive and iterative tree traversal
 - Level order traversal using BFS
 - Queue-based tree traversal
 - Binary tree depth and recursive relationships
@@ -55,55 +56,54 @@ Currently working on:
 
 ---
 
-## Recent Progress — December 3, 2026
+## Recent Progress — December 4, 2026
 
-### Binary Search Trees — Validation
+### Binary Search Trees — Kth Smallest Element
 
 - Reviewed why inorder traversal of a valid BST produces values in sorted ascending order.
-- Understood why checking only immediate children is insufficient for validating a BST.
-- Identified how a deep node can satisfy its parent relationship while violating a constraint imposed by an ancestor.
-- Learned the valid-range approach for BST validation.
-- Used the condition `min < node->val < max` to validate each node.
-- Understood how valid ranges are updated during recursion:
-  - Left subtree → `(min, node->val)`
-  - Right subtree → `(node->val, max)`
-- Understood that ancestor constraints must be carried through the recursive calls.
-- Implemented recursive BST validation using lower and upper bounds.
-- Used strict inequalities so duplicate values are treated as invalid.
-- Applied the range-validation approach to LeetCode 98 — Validate Binary Search Tree.
-- Successfully passed the LeetCode test cases.
-- Tested key edge cases:
-  - Single node
-  - `nullptr`
-  - Valid multi-level BST
-  - Deep subtree violation
-  - Duplicate values
+- Understood how inorder traversal can identify the Kth smallest element.
+- Established that the Kth node visited during inorder traversal is the Kth smallest element.
+- Implemented the recursive inorder traversal approach.
+- Used shared variables through references to maintain the visited-node counter and answer across recursive calls.
+- Implemented early stopping after finding the Kth smallest element.
+- Understood how the stopping condition propagates through recursive calls.
+- Implemented the iterative inorder traversal approach using `stack<TreeNode*>`.
+- Understood how an explicit stack simulates recursive inorder traversal.
+- Practised pushing nodes while moving left, popping and processing nodes, and moving into right subtrees.
+- Understood why the iterative traversal continues while either the current node exists or the stack is non-empty.
+- Solved LeetCode 230 — Kth Smallest Element in a BST using both recursive and iterative approaches.
+- Successfully passed all LeetCode test cases with both implementations.
+- Tested important edge cases:
+  - Single-node BST
+  - `k = 1`
+  - `k = n`
   - Skewed BST
-- Analyzed the solution as `O(n)` time and `O(h)` auxiliary space, where `h` is the tree height.
-- Added the solution to the `LeetCode` directory.
+- Compared recursive and iterative traversal approaches.
+- Analyzed both implementations as `O(h + k)` time and `O(h)` auxiliary space, where `h` is the tree height.
+- Understood how balanced and skewed tree structures affect traversal stack space.
 
-### BST Validation Pattern
+### Kth Smallest Element Pattern
 
 ```text
-BST Validation
-       ↓
-Carry valid range for each node
-       ↓
-Check min < node->val < max
-       ↓
-Left  → (min, node->val)
-Right → (node->val, max)
-       ↓
-Validate both subtrees
-       ↓
-Detect deep ancestor violations
-       ↓
-O(n) time / O(h) auxiliary space
+BST
+ ↓
+Inorder Traversal
+ ↓
+Sorted Ascending Sequence
+ ↓
+Count Visited Nodes
+ ↓
+Kth Node Visited
+ ↓
+Return Kth Smallest Element
+
+Recursive → System Call Stack
+Iterative → Explicit Stack
 ```
 
 ### LeetCode
 
-- **98 — Validate Binary Search Tree**
+- **230 — Kth Smallest Element in a BST**
 
 ---
 
@@ -146,6 +146,23 @@ Problems practised include:
 - Coin Change
 - Minimum Falling Path Sum
 
+### Binary Search Trees
+
+- BST ordering invariant
+- BST search
+- BST insertion
+- Inorder traversal of BST
+- BST validation
+- Recursive range validation
+- Ancestor constraint propagation
+- Strict BST bounds and duplicate handling
+- Kth smallest element
+- Recursive inorder traversal
+- Iterative inorder traversal
+- Explicit stack-based traversal
+- Early stopping during inorder traversal
+- BST search, insertion, validation and traversal complexity
+
 ### Pattern Recognition
 
 Patterns practised include:
@@ -186,6 +203,18 @@ Patterns practised include:
 - Inorder traversal of BST
 - BST validation
 - Recursive range validation
+- Kth smallest element using inorder traversal
+- Recursive and iterative traversal
+- Explicit stack-based traversal
+
+### LeetCode
+
+- **98 — Validate Binary Search Tree**
+- **101 — Symmetric Tree**
+- **110 — Balanced Binary Tree**
+- **230 — Kth Smallest Element in a BST**
+- **700 — Search in a Binary Search Tree**
+- **701 — Insert into a Binary Search Tree**
 
 ---
 
