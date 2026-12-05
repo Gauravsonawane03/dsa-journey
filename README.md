@@ -1,10 +1,8 @@
-# Data Structures & Algorithms Journey
+# Data Structures & Algorithms
 
-This repository documents my DSA learning through structured problem solving, implementation, and interview-oriented practice.
+This repository documents my journey of learning Data Structures and Algorithms through C++, problem-solving, and practical implementation.
 
-The goal is to develop strong algorithmic thinking, recognize reusable patterns, and solve problems independently.
-
----
+**Goal:** Develop strong algorithmic thinking, recognize reusable patterns, and solve problems independently.
 
 ## Repository Structure
 
@@ -21,221 +19,68 @@ DSA/
 └── .gitignore
 ```
 
----
-
 ## Current Focus
 
-**Binary Search Trees, Recursion & Tree Traversal Patterns**
+**Binary Search Trees and Tree Traversal**
 
-Currently working on:
-
-- Binary tree fundamentals
-- Binary Search Tree fundamentals
-- BST ordering invariant
-- BST search
-- BST insertion
-- BST validation
-- Kth smallest element in a BST
-- Inorder traversal and sorted-order property
-- Recursive and iterative tree traversal
-- Level order traversal using BFS
-- Queue-based tree traversal
-- Binary tree depth and recursive relationships
-- Binary tree diameter
-- Binary tree inversion
-- Lowest Common Ancestor
-- Path Sum
-- Balanced Binary Tree
-- Symmetric Tree
-- Recursion base cases
-- Time and auxiliary-space analysis
-- Independent implementation
-- Pattern recognition
-- Testing and debugging
-- Retention of previously learned patterns
-
----
-
-## Recent Progress — December 4, 2026
-
-### Binary Search Trees — Kth Smallest Element
-
-- Reviewed why inorder traversal of a valid BST produces values in sorted ascending order.
-- Understood how inorder traversal can identify the Kth smallest element.
-- Established that the Kth node visited during inorder traversal is the Kth smallest element.
-- Implemented the recursive inorder traversal approach.
-- Used shared variables through references to maintain the visited-node counter and answer across recursive calls.
-- Implemented early stopping after finding the Kth smallest element.
-- Understood how the stopping condition propagates through recursive calls.
-- Implemented the iterative inorder traversal approach using `stack<TreeNode*>`.
-- Understood how an explicit stack simulates recursive inorder traversal.
-- Practised pushing nodes while moving left, popping and processing nodes, and moving into right subtrees.
-- Understood why the iterative traversal continues while either the current node exists or the stack is non-empty.
-- Solved LeetCode 230 — Kth Smallest Element in a BST using both recursive and iterative approaches.
-- Successfully passed all LeetCode test cases with both implementations.
-- Tested important edge cases:
-  - Single-node BST
-  - `k = 1`
-  - `k = n`
-  - Skewed BST
-- Compared recursive and iterative traversal approaches.
-- Analyzed both implementations as `O(h + k)` time and `O(h)` auxiliary space, where `h` is the tree height.
-- Understood how balanced and skewed tree structures affect traversal stack space.
-
-### Kth Smallest Element Pattern
-
-```text
-BST
- ↓
-Inorder Traversal
- ↓
-Sorted Ascending Sequence
- ↓
-Count Visited Nodes
- ↓
-Kth Node Visited
- ↓
-Return Kth Smallest Element
-
-Recursive → System Call Stack
-Iterative → Explicit Stack
-```
-
-### LeetCode
-
-- **230 — Kth Smallest Element in a BST**
-
----
-
-## Traversal Patterns
-
-```text
-Preorder:    Root → Left → Right
-Inorder:     Left → Root → Right
-Postorder:   Left → Right → Root
-Level Order: Level by Level using a Queue
-```
-
----
-
-## Current DSA Progress
-
-### Dynamic Programming
-
-- 1D DP
-- 2D/Grid DP
-- 0/1 Knapsack
-- Subset-sum DP
-- Unbounded-choice DP
-- Memoization
-- Tabulation
-- Path and cost optimization
-- Take/skip decision DP
-
-Problems practised include:
-
-- Climbing Stairs
-- House Robber
-- Min Cost Climbing Stairs
-- Unique Paths
-- Unique Paths II
-- Longest Increasing Subsequence
-- Minimum Path Sum
-- 0/1 Knapsack
-- Partition Equal Subset Sum
-- Coin Change
-- Minimum Falling Path Sum
-
-### Binary Search Trees
-
-- BST ordering invariant
-- BST search
-- BST insertion
-- Inorder traversal of BST
-- BST validation
-- Recursive range validation
-- Ancestor constraint propagation
-- Strict BST bounds and duplicate handling
+- BST properties, search, insertion and validation
+- Recursive and iterative inorder traversal
 - Kth smallest element
-- Recursive inorder traversal
-- Iterative inorder traversal
-- Explicit stack-based traversal
-- Early stopping during inorder traversal
-- BST search, insertion, validation and traversal complexity
+- BST Iterator
+- Tree recursion and traversal patterns
+- Time and space complexity analysis
 
-### Pattern Recognition
+## Recent Progress — December 5, 2026
 
-Patterns practised include:
+**BST Iterator — LeetCode 173**
+- Implemented an iterative BST Iterator using an explicit stack.
+- Implemented `next()` and `hasNext()`.
+- Used a helper to maintain the leftmost path of pending nodes.
+- Understood how the stack preserves inorder traversal state between calls.
+- Tested single-node, skewed and balanced BSTs.
+- LeetCode: Accepted (61/61 test cases).
 
+**Sliding Window Retrieval — LeetCode 209**
+- Independently reconstructed the variable-size sliding-window approach.
+- Practised expanding and shrinking the window while maintaining the sum condition.
+- Achieved O(n) time and O(1) auxiliary space.
+- LeetCode: Accepted (23/23 test cases).
+
+## Topics and Patterns Practised
+
+- Arrays, strings and hashing
+- Two pointers and sliding window
+- Binary search and prefix sums
 - Recursion and backtracking
-- Take/skip decisions
-- Binary search
-- Prefix sums and frequency maps
-- Two pointers
-- Sliding window
-- Boyer–Moore voting
-- Hash-map complement lookup
-- Prefix/suffix products
-- Frequency counting
-- Bucket-based grouping
-- Hashing-based sequence detection
-- String grouping using canonical keys
-- Monotonic stack
-- Stack and queue transformations
-- Circular queue
-- Stack-based collision simulation
+- Linked lists and pointer techniques
+- Stacks, queues and monotonic stack
 - Dynamic programming
-- Fast and slow pointers
-- Dummy-node linked-list technique
-- Binary tree traversal
-- Level order / BFS
-- Tree depth recursion
-- Binary tree diameter
-- Binary tree inversion
-- Lowest Common Ancestor
-- Path Sum
-- Balanced Binary Tree
-- Symmetric Tree
-- Binary Search Tree
-- BST search
-- BST insertion
-- BST ordering invariant
-- Inorder traversal of BST
-- BST validation
-- Recursive range validation
-- Kth smallest element using inorder traversal
-- Recursive and iterative traversal
-- Explicit stack-based traversal
+- Binary trees and BSTs
+- DFS, BFS and tree traversal
 
-### LeetCode
+## Selected LeetCode Problems
 
-- **98 — Validate Binary Search Tree**
-- **101 — Symmetric Tree**
-- **110 — Balanced Binary Tree**
-- **230 — Kth Smallest Element in a BST**
-- **700 — Search in a Binary Search Tree**
-- **701 — Insert into a Binary Search Tree**
-
----
+| Problem | Topic |
+|---|---|
+| 98 — Validate Binary Search Tree | BST |
+| 101 — Symmetric Tree | Binary Tree |
+| 110 — Balanced Binary Tree | Binary Tree |
+| 173 — Binary Search Tree Iterator | BST / Stack |
+| 209 — Minimum Size Subarray Sum | Sliding Window |
+| 230 — Kth Smallest Element in a BST | BST |
+| 700 — Search in a Binary Search Tree | BST |
+| 701 — Insert into a Binary Search Tree | BST |
 
 ## Problem-Solving Approach
 
 1. Understand the problem and constraints.
 2. Identify relevant concepts and patterns.
 3. Develop a baseline approach.
-4. Look for optimization opportunities.
-5. Attempt independently.
-6. Implement and test.
-7. Debug and examine edge cases.
-8. Analyze time and auxiliary-space complexity.
-9. Review the reasoning.
-10. Revisit older patterns through spaced practice.
-11. Improve independent problem-solving ability.
-12. Commit meaningful work using Git.
-
-The focus is on understanding, implementation, debugging, pattern recognition, and retention rather than maximizing problem count.
-
----
+4. Optimize where appropriate.
+5. Implement independently.
+6. Test, debug and examine edge cases.
+7. Analyze time and space complexity.
+8. Revisit problems to strengthen retention.
 
 ## Tools
 
@@ -245,10 +90,6 @@ The focus is on understanding, implementation, debugging, pattern recognition, a
 - LeetCode
 - Striver A2Z
 
----
-
 ## Goal
 
-Build strong algorithmic thinking and independent problem-solving ability for software engineering interviews.
-
-The objective is to understand why solutions work, recognize reusable patterns, implement them independently, debug mistakes, analyze complexity, and apply learned patterns to unfamiliar problems.
+Build strong problem-solving skills, understand algorithms from first principles, and develop the ability to independently solve unfamiliar problems for software engineering interviews.
