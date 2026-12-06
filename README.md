@@ -21,30 +21,30 @@ DSA/
 
 ## Current Focus
 
-**Binary Search Trees and Tree Traversal**
+**Binary Search Trees, Prefix Sums and Hashing**
 
 - BST properties, search, insertion and validation
 - Recursive and iterative inorder traversal
-- Kth smallest element
-- BST Iterator
+- Kth smallest element and BST Iterator
+- Lowest Common Ancestor in a BST
+- Prefix sums and hash-map techniques
 - Tree recursion and traversal patterns
 - Time and space complexity analysis
 
-## Recent Progress — December 5, 2026
+## Recent Progress — December 6, 2026
 
-**BST Iterator — LeetCode 173**
-- Implemented an iterative BST Iterator using an explicit stack.
-- Implemented `next()` and `hasNext()`.
-- Used a helper to maintain the leftmost path of pending nodes.
-- Understood how the stack preserves inorder traversal state between calls.
-- Tested single-node, skewed and balanced BSTs.
-- LeetCode: Accepted (61/61 test cases).
+**Lowest Common Ancestor of a BST — LeetCode 235**
+- Implemented a recursive solution using BST ordering.
+- Used subtree comparisons to identify the LCA without exploring both subtrees.
+- Handled ancestor and split-point cases.
+- LeetCode: Accepted (31/31 test cases).
 
-**Sliding Window Retrieval — LeetCode 209**
-- Independently reconstructed the variable-size sliding-window approach.
-- Practised expanding and shrinking the window while maintaining the sum condition.
-- Achieved O(n) time and O(1) auxiliary space.
-- LeetCode: Accepted (23/23 test cases).
+**Contiguous Array — LeetCode 525**
+- Independently implemented the prefix-sum and hash-map approach.
+- Transformed binary values into `-1` and `+1`.
+- Stored the earliest index of each prefix sum to find the longest zero-sum subarray.
+- Achieved O(n) average time and O(n) auxiliary space.
+- LeetCode: Accepted (566/566 test cases).
 
 ## Topics and Patterns Practised
 
@@ -68,6 +68,8 @@ DSA/
 | 173 — Binary Search Tree Iterator | BST / Stack |
 | 209 — Minimum Size Subarray Sum | Sliding Window |
 | 230 — Kth Smallest Element in a BST | BST |
+| 235 — Lowest Common Ancestor of a BST | BST |
+| 525 — Contiguous Array | Prefix Sum / Hashing |
 | 700 — Search in a Binary Search Tree | BST |
 | 701 — Insert into a Binary Search Tree | BST |
 
