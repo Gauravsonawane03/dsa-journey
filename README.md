@@ -1,6 +1,6 @@
 # Data Structures & Algorithms
 
-This repository documents my journey of learning Data Structures and Algorithms through C++, problem-solving, and practical implementation.
+This repository documents my journey of learning Data Structures and Algorithms through problem-solving and practical implementation.
 
 **Goal:** Develop strong algorithmic thinking, recognize reusable patterns, and solve problems independently.
 
@@ -21,30 +21,35 @@ DSA/
 
 ## Current Focus
 
-**Binary Search Trees, Prefix Sums and Hashing**
+**Binary Search Trees and Monotonic Stack**
 
 - BST properties, search, insertion and validation
 - Recursive and iterative inorder traversal
 - Kth smallest element and BST Iterator
 - Lowest Common Ancestor in a BST
-- Prefix sums and hash-map techniques
-- Tree recursion and traversal patterns
+- BST node deletion and inorder successor
+- Monotonic stack and circular array traversal
+- Prefix sums and hashing
 - Time and space complexity analysis
 
-## Recent Progress — December 6, 2026
+## Recent Progress — December 7, 2026
 
-**Lowest Common Ancestor of a BST — LeetCode 235**
-- Implemented a recursive solution using BST ordering.
-- Used subtree comparisons to identify the LCA without exploring both subtrees.
-- Handled ancestor and split-point cases.
-- LeetCode: Accepted (31/31 test cases).
+**Delete Node in a BST — LeetCode 450**
 
-**Contiguous Array — LeetCode 525**
-- Independently implemented the prefix-sum and hash-map approach.
-- Transformed binary values into `-1` and `+1`.
-- Stored the earliest index of each prefix sum to find the longest zero-sum subarray.
-- Achieved O(n) average time and O(n) auxiliary space.
-- LeetCode: Accepted (566/566 test cases).
+- Implemented recursive BST deletion.
+- Handled leaf nodes, nodes with one child and nodes with two children.
+- Used the inorder successor to replace a node with two children.
+- Implemented a helper to find the minimum node in the right subtree.
+- Reviewed pointer updates and memory management during deletion.
+- LeetCode: Accepted (95/95 test cases).
+
+**Next Greater Element II — LeetCode 503**
+
+- Implemented a monotonic stack approach for a circular array.
+- Used two traversals with modulo indexing to handle circularity.
+- Maintained a decreasing stack and removed elements that could not be the next greater element.
+- Achieved O(n) time and O(n) auxiliary space.
+- LeetCode: Accepted (223/223 test cases).
 
 ## Topics and Patterns Practised
 
@@ -69,6 +74,8 @@ DSA/
 | 209 — Minimum Size Subarray Sum | Sliding Window |
 | 230 — Kth Smallest Element in a BST | BST |
 | 235 — Lowest Common Ancestor of a BST | BST |
+| 450 — Delete Node in a BST | BST |
+| 503 — Next Greater Element II | Monotonic Stack |
 | 525 — Contiguous Array | Prefix Sum / Hashing |
 | 700 — Search in a Binary Search Tree | BST |
 | 701 — Insert into a Binary Search Tree | BST |
