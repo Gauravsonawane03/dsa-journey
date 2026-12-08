@@ -21,7 +21,7 @@ DSA/
 
 ## Current Focus
 
-**Binary Search Trees and Monotonic Stack**
+**BST Checkpoint Completed — Moving Towards Heaps and Priority Queues**
 
 - BST properties, search, insertion and validation
 - Recursive and iterative inorder traversal
@@ -31,25 +31,33 @@ DSA/
 - Monotonic stack and circular array traversal
 - Prefix sums and hashing
 - Time and space complexity analysis
+- Upcoming: Heaps and Priority Queues
 
-## Recent Progress — December 7, 2026
+## Recent Progress — December 8, 2026
 
-**Delete Node in a BST — LeetCode 450**
+**BST Capability Checkpoint**
 
-- Implemented recursive BST deletion.
-- Handled leaf nodes, nodes with one child and nodes with two children.
-- Used the inorder successor to replace a node with two children.
-- Implemented a helper to find the minimum node in the right subtree.
-- Reviewed pointer updates and memory management during deletion.
-- LeetCode: Accepted (95/95 test cases).
+- Independently explained BST ordering, search, insertion and validation using lower and upper bounds.
+- Reconstructed recursive BST deletion logic (LeetCode 450) without referring to the previous implementation.
+- Handled leaf deletion, one-child deletion, two-child deletion, root deletion and missing keys.
+- Identified and corrected a pointer-handling error during implementation.
+- LeetCode 450: Accepted (95/95 test cases).
 
-**Next Greater Element II — LeetCode 503**
+**Daily Temperatures — LeetCode 739**
 
-- Implemented a monotonic stack approach for a circular array.
-- Used two traversals with modulo indexing to handle circularity.
-- Maintained a decreasing stack and removed elements that could not be the next greater element.
+- Independently reconstructed the monotonic stack approach.
+- Used a stack of indices to track unresolved temperatures.
+- Calculated waiting days when a warmer temperature was encountered.
+- Handled equal temperatures and cases with no warmer future day.
 - Achieved O(n) time and O(n) auxiliary space.
-- LeetCode: Accepted (223/223 test cases).
+- LeetCode: Accepted (48/48 test cases).
+
+**Checkpoint Outcome**
+
+- Reinforced BST fundamentals and deletion operations.
+- Demonstrated independent retrieval of a previously practised monotonic stack pattern.
+- Completed the BST capability checkpoint.
+- Ready to progress towards Heaps and Priority Queues.
 
 ## Topics and Patterns Practised
 
@@ -79,6 +87,7 @@ DSA/
 | 525 — Contiguous Array | Prefix Sum / Hashing |
 | 700 — Search in a Binary Search Tree | BST |
 | 701 — Insert into a Binary Search Tree | BST |
+| 739 — Daily Temperatures | Monotonic Stack |
 
 ## Problem-Solving Approach
 
