@@ -21,43 +21,42 @@ DSA/
 
 ## Current Focus
 
-**BST Checkpoint Completed — Moving Towards Heaps and Priority Queues**
+**Heaps and Priority Queues — Initial Learning**
 
-- BST properties, search, insertion and validation
-- Recursive and iterative inorder traversal
-- Kth smallest element and BST Iterator
-- Lowest Common Ancestor in a BST
-- BST node deletion and inorder successor
-- Monotonic stack and circular array traversal
-- Prefix sums and hashing
+- Binary heap properties and complete binary tree structure
+- Min Heap and Max Heap
+- Array representation and parent-child index relationships
+- C++ STL `priority_queue`
+- Max heap and min heap implementation
+- Heap-based problem solving
 - Time and space complexity analysis
-- Upcoming: Heaps and Priority Queues
 
-## Recent Progress — December 8, 2026
+## Recent Progress — December 10, 2026
 
-**BST Capability Checkpoint**
+**Heaps and Priority Queues**
 
-- Independently explained BST ordering, search, insertion and validation using lower and upper bounds.
-- Reconstructed recursive BST deletion logic (LeetCode 450) without referring to the previous implementation.
-- Handled leaf deletion, one-child deletion, two-child deletion, root deletion and missing keys.
-- Identified and corrected a pointer-handling error during implementation.
-- LeetCode 450: Accepted (95/95 test cases).
+- Learned the complete binary tree property and heap ordering property.
+- Understood the differences between Min Heap and Max Heap.
+- Practised array representation of heaps and parent-child index calculations.
+- Practised C++ STL `priority_queue`, including `push()`, `top()`, `pop()`, `empty()` and `size()`.
+- Understood the difference between heap ordering and BST ordering.
+- Learned how a max heap can be used to retrieve the kth largest element.
 
-**Daily Temperatures — LeetCode 739**
+**Kth Largest Element in an Array — LeetCode 215**
 
-- Independently reconstructed the monotonic stack approach.
-- Used a stack of indices to track unresolved temperatures.
-- Calculated waiting days when a warmer temperature was encountered.
-- Handled equal temperatures and cases with no warmer future day.
-- Achieved O(n) time and O(n) auxiliary space.
-- LeetCode: Accepted (48/48 test cases).
+- Implemented the max heap approach using C++ `priority_queue`.
+- Inserted all array elements into a max heap.
+- Removed the largest element `k - 1` times to retrieve the kth largest element.
+- Analysed time complexity of O(n log n) and auxiliary space complexity of O(n).
+- LeetCode: Accepted (47/47 test cases).
 
 **Checkpoint Outcome**
 
-- Reinforced BST fundamentals and deletion operations.
-- Demonstrated independent retrieval of a previously practised monotonic stack pattern.
-- Completed the BST capability checkpoint.
-- Ready to progress towards Heaps and Priority Queues.
+- Established initial understanding of heaps and priority queues.
+- Applied the max heap approach to a problem-solving task.
+- Understood the concept of optimizing the solution using a min heap of size k.
+- Min heap optimization implementation remains pending.
+- Heap problem-solving ability will be strengthened through independent reconstruction and further practice.
 
 ## Topics and Patterns Practised
 
@@ -70,6 +69,7 @@ DSA/
 - Dynamic programming
 - Binary trees and BSTs
 - DFS, BFS and tree traversal
+- Heaps and Priority Queues
 
 ## Selected LeetCode Problems
 
@@ -80,6 +80,7 @@ DSA/
 | 110 — Balanced Binary Tree | Binary Tree |
 | 173 — Binary Search Tree Iterator | BST / Stack |
 | 209 — Minimum Size Subarray Sum | Sliding Window |
+| 215 — Kth Largest Element in an Array | Heap / Priority Queue |
 | 230 — Kth Smallest Element in a BST | BST |
 | 235 — Lowest Common Ancestor of a BST | BST |
 | 450 — Delete Node in a BST | BST |
