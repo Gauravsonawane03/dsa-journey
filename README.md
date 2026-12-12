@@ -21,7 +21,7 @@ DSA/
 
 ## Current Focus
 
-**Heaps and Priority Queues — Initial Learning**
+**Heaps and Priority Queues**
 
 - Binary heap properties and complete binary tree structure
 - Min Heap and Max Heap
@@ -31,32 +31,31 @@ DSA/
 - Heap-based problem solving
 - Time and space complexity analysis
 
-## Recent Progress — December 10, 2026
+## Recent Progress — December 12, 2026
 
-**Heaps and Priority Queues**
+**Heap Implementation Checkpoint**
 
-- Learned the complete binary tree property and heap ordering property.
-- Understood the differences between Min Heap and Max Heap.
-- Practised array representation of heaps and parent-child index calculations.
-- Practised C++ STL `priority_queue`, including `push()`, `top()`, `pop()`, `empty()` and `size()`.
-- Understood the difference between heap ordering and BST ordering.
-- Learned how a max heap can be used to retrieve the kth largest element.
+- Reconstructed the max heap approach for LeetCode 215 without referring to the previous implementation.
+- Reinforced heap ordering and the process of removing the largest `k - 1` elements to retrieve the kth largest.
+- Implemented the optimized size-k min heap approach using C++ STL `priority_queue` and `greater<int>`.
+- Maintained only the k largest elements by removing the smallest element whenever a larger candidate arrived.
+- Understood why `pq.top()` represents the kth largest element after processing the array.
+- Compared both approaches and analysed their time and auxiliary space complexities.
 
 **Kth Largest Element in an Array — LeetCode 215**
 
-- Implemented the max heap approach using C++ `priority_queue`.
-- Inserted all array elements into a max heap.
-- Removed the largest element `k - 1` times to retrieve the kth largest element.
-- Analysed time complexity of O(n log n) and auxiliary space complexity of O(n).
-- LeetCode: Accepted (47/47 test cases).
+- Max heap approach: O(n log n) time and O(n) auxiliary space.
+- Size-k min heap approach: O(n log k) time and O(k) auxiliary space.
+- Both implementations accepted (47/47 test cases each).
+- Max heap reconstruction completed independently.
+- Min heap implementation completed with step-by-step guidance.
 
 **Checkpoint Outcome**
 
-- Established initial understanding of heaps and priority queues.
-- Applied the max heap approach to a problem-solving task.
-- Understood the concept of optimizing the solution using a min heap of size k.
-- Min heap optimization implementation remains pending.
-- Heap problem-solving ability will be strengthened through independent reconstruction and further practice.
+- Demonstrated understanding of heap properties and C++ priority queues.
+- Successfully implemented and tested both max heap and size-k min heap approaches.
+- Understood the space and time efficiency trade-offs.
+- Independent implementation of unfamiliar heap problems remains to be developed through further practice.
 
 ## Topics and Patterns Practised
 
