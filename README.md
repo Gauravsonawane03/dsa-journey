@@ -1,3 +1,4 @@
+
 # Data Structures & Algorithms
 
 This repository documents my journey of learning Data Structures and Algorithms through problem-solving and practical implementation.
@@ -31,31 +32,32 @@ DSA/
 - Heap-based problem solving
 - Time and space complexity analysis
 
-## Recent Progress — December 12, 2026
+## Recent Progress — December 13, 2026
 
-**Heap Implementation Checkpoint**
+**Heap Application — Top K Frequent Elements**
 
-- Reconstructed the max heap approach for LeetCode 215 without referring to the previous implementation.
-- Reinforced heap ordering and the process of removing the largest `k - 1` elements to retrieve the kth largest.
-- Implemented the optimized size-k min heap approach using C++ STL `priority_queue` and `greater<int>`.
-- Maintained only the k largest elements by removing the smallest element whenever a larger candidate arrived.
-- Understood why `pq.top()` represents the kth largest element after processing the array.
-- Compared both approaches and analysed their time and auxiliary space complexities.
+- Solved LeetCode 347 — Top K Frequent Elements using a size-k min heap.
+- Used `unordered_map` to count element frequencies.
+- Stored `{frequency, element}` pairs in a min heap using C++ STL `priority_queue` and `greater<pair<int,int>>`.
+- Maintained only the k most frequent elements by removing the smallest frequency whenever heap size exceeded k.
+- Extracted the original elements from the remaining heap.
+- Compared sorting and heap-based approaches and analysed time and space complexity.
+- Implementation completed with step-by-step guidance.
+- LeetCode: Accepted (26/26 test cases).
 
-**Kth Largest Element in an Array — LeetCode 215**
+**C++ STL Reinforcement — Priority Queue**
 
-- Max heap approach: O(n log n) time and O(n) auxiliary space.
-- Size-k min heap approach: O(n log k) time and O(k) auxiliary space.
-- Both implementations accepted (47/47 test cases each).
-- Max heap reconstruction completed independently.
-- Min heap implementation completed with step-by-step guidance.
+- Revised max heap and min heap behaviour.
+- Reinforced `top()`, `push()` and `pop()`.
+- Understood why `pop()` does not return the removed element.
+- Compared heap-based selection with sorting.
 
 **Checkpoint Outcome**
 
-- Demonstrated understanding of heap properties and C++ priority queues.
-- Successfully implemented and tested both max heap and size-k min heap approaches.
-- Understood the space and time efficiency trade-offs.
-- Independent implementation of unfamiliar heap problems remains to be developed through further practice.
+- Applied heap knowledge to a new problem involving frequency counting.
+- Understood how a size-k min heap retains the k highest-frequency elements.
+- Demonstrated understanding of priority queue operations and heap-based selection.
+- Independent implementation of an unfamiliar heap problem remains to be tested.
 
 ## Topics and Patterns Practised
 
@@ -82,6 +84,7 @@ DSA/
 | 215 — Kth Largest Element in an Array | Heap / Priority Queue |
 | 230 — Kth Smallest Element in a BST | BST |
 | 235 — Lowest Common Ancestor of a BST | BST |
+| 347 — Top K Frequent Elements | Heap / Hashing |
 | 450 — Delete Node in a BST | BST |
 | 503 — Next Greater Element II | Monotonic Stack |
 | 525 — Contiguous Array | Prefix Sum / Hashing |
