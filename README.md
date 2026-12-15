@@ -32,32 +32,41 @@ DSA/
 - Heap-based problem solving
 - Time and space complexity analysis
 
-## Recent Progress — December 13, 2026
+## Recent Progress — December 15, 2026
 
-**Heap Application — Top K Frequent Elements**
+**Heap Retention — Top K Frequent Elements**
 
-- Solved LeetCode 347 — Top K Frequent Elements using a size-k min heap.
-- Used `unordered_map` to count element frequencies.
-- Stored `{frequency, element}` pairs in a min heap using C++ STL `priority_queue` and `greater<pair<int,int>>`.
-- Maintained only the k most frequent elements by removing the smallest frequency whenever heap size exceeded k.
-- Extracted the original elements from the remaining heap.
-- Compared sorting and heap-based approaches and analysed time and space complexity.
-- Implementation completed with step-by-step guidance.
+- Reconstructed LeetCode 347 — Top K Frequent Elements independently from a blank editor.
+- Used `unordered_map` for frequency counting.
+- Implemented a size-k min heap storing `{frequency, element}` pairs.
+- Explained why the smallest retained frequency stays at the top.
+- Reinforced pair ordering using `greater<pair<int,int>>`.
+- Analysed time and space complexity.
 - LeetCode: Accepted (26/26 test cases).
+
+**Fresh Heap Problem — Kth Largest Element in a Stream**
+
+- Solved LeetCode 703 using a size-k min heap.
+- Maintained the k largest elements while processing incoming stream values.
+- Implemented the constructor to process initial elements and maintain the heap size.
+- Implemented `add()` to update the heap and return the kth largest element.
+- Understood why the priority queue and k must persist as class members.
+- LeetCode: Accepted (12/12 test cases).
+- Implementation completed independently.
 
 **C++ STL Reinforcement — Priority Queue**
 
-- Revised max heap and min heap behaviour.
-- Reinforced `top()`, `push()` and `pop()`.
-- Understood why `pop()` does not return the removed element.
-- Compared heap-based selection with sorting.
+- Explained `greater<pair<int,int>>` and min heap ordering.
+- Reinforced lexicographical pair comparison using `.first` and `.second`.
+- Understood why `.first` represents frequency and `.second` stores the original element in LC 347.
+- Reinforced how `minHeap.top().second` retrieves the original element associated with the smallest frequency.
 
 **Checkpoint Outcome**
 
-- Applied heap knowledge to a new problem involving frequency counting.
-- Understood how a size-k min heap retains the k highest-frequency elements.
-- Demonstrated understanding of priority queue operations and heap-based selection.
-- Independent implementation of an unfamiliar heap problem remains to be tested.
+- Successfully reconstructed a previously guided heap solution independently.
+- Applied the size-k min heap pattern to a fresh streaming problem.
+- Demonstrated independent implementation and understanding of heap-based selection.
+- Further retention and application will be evaluated through spaced revision and mixed problems.
 
 ## Topics and Patterns Practised
 
@@ -90,6 +99,7 @@ DSA/
 | 525 — Contiguous Array | Prefix Sum / Hashing |
 | 700 — Search in a Binary Search Tree | BST |
 | 701 — Insert into a Binary Search Tree | BST |
+| 703 — Kth Largest Element in a Stream | Heap / Priority Queue |
 | 739 — Daily Temperatures | Monotonic Stack |
 
 ## Problem-Solving Approach
