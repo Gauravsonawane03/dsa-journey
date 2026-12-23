@@ -28,27 +28,30 @@ DSA/
 - Greedy choice and local optimality
 - Greedy vs brute force and dynamic programming
 - Sorting-based greedy strategies
+- Decision-based greedy strategies
 - Two-pointer techniques
 - Greedy problem-solving and correctness reasoning
 - Time and space complexity analysis
 
-## Recent Progress — December 22, 2026
+## Recent Progress — December 23, 2026
 
-**Greedy Algorithms — Introduction**
+**Greedy Algorithms — Decision-Based Greedy**
 
-- Learned the fundamentals of greedy algorithms and locally optimal choices.
-- Explored the difference between greedy, brute force and dynamic programming.
-- Worked through a task scheduling example involving deadlines and rewards.
-- Understood how scheduling tasks in the latest available valid slot can preserve earlier slots for tasks with tighter deadlines.
+- Explored greedy decision-making with changing state.
+- Practised tracking available resources while processing elements sequentially.
+- Understood how current decisions affect future choices.
+- Explored why preserving useful resources can make a greedy decision preferable.
 
-**LeetCode 455 — Assign Cookies**
+**LeetCode 860 — Lemonade Change**
 
-- Applied a sorting-based greedy strategy.
-- Sorted children by greed factor and cookies by size.
-- Implemented a two-pointer approach to maximize the number of satisfied children.
-- Understood why insufficient cookie sizes can be safely discarded.
-- Analysed pointer movement and time and space complexity.
-- LeetCode: Implementation completed and reviewed.
+- Implemented a greedy approach using counters to track available $5 and $10 bills.
+- Handled customer payments of $5, $10 and $20.
+- Prioritized giving one $10 bill and one $5 bill as change for a $20 payment when possible.
+- Used three $5 bills as an alternative when the preferred combination was unavailable.
+- Analysed state updates and failure conditions.
+- Time Complexity: O(n).
+- Auxiliary Space: O(1).
+- LeetCode: Accepted (62/62 test cases).
 
 ## Topics and Patterns Practised
 
@@ -85,6 +88,7 @@ DSA/
 | 701 — Insert into a Binary Search Tree | BST |
 | 703 — Kth Largest Element in a Stream | Heap / Priority Queue |
 | 739 — Daily Temperatures | Monotonic Stack |
+| 860 — Lemonade Change | Greedy / State Tracking |
 
 ## Problem-Solving Approach
 
