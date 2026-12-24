@@ -33,25 +33,38 @@ DSA/
 - Greedy problem-solving and correctness reasoning
 - Time and space complexity analysis
 
-## Recent Progress — December 23, 2026
+## Recent Progress — December 24, 2026
 
-**Greedy Algorithms — Decision-Based Greedy**
+**Greedy Algorithms — Sorting-Based Greedy**
 
-- Explored greedy decision-making with changing state.
-- Practised tracking available resources while processing elements sequentially.
-- Understood how current decisions affect future choices.
-- Explored why preserving useful resources can make a greedy decision preferable.
+- Studied greedy selection based on maximizing units per available truck slot.
+- Learned custom sorting using a C++ lambda comparator.
+- Understood how to select the maximum possible boxes while respecting remaining truck capacity.
 
-**LeetCode 860 — Lemonade Change**
+**LeetCode 1710 — Maximum Units on a Truck**
 
-- Implemented a greedy approach using counters to track available $5 and $10 bills.
-- Handled customer payments of $5, $10 and $20.
-- Prioritized giving one $10 bill and one $5 bill as change for a $20 payment when possible.
-- Used three $5 bills as an alternative when the preferred combination was unavailable.
-- Analysed state updates and failure conditions.
-- Time Complexity: O(n).
-- Auxiliary Space: O(1).
-- LeetCode: Accepted (62/62 test cases).
+- Implemented descending sorting by units per box.
+- Applied greedy selection to maximize total units.
+- Analysed capacity tracking and early termination.
+- Time Complexity: O(n log n).
+- LeetCode: Accepted (77/77 test cases).
+
+**Heap — Max Heap Revision**
+
+- Revised max heap operations using C++ `priority_queue`.
+- Practised retrieving and removing the two largest elements.
+- Applied heap operations to repeatedly process the two heaviest stones.
+
+**LeetCode 1046 — Last Stone Weight**
+
+- Implemented a max heap approach using `priority_queue`.
+- Used `top()`, `pop()` and `push()` to simulate stone collisions.
+- Handled equal and unequal stone weights.
+- Time Complexity: O(n log n).
+- Auxiliary Space: O(n).
+- LeetCode: Accepted (74/74 test cases).
+
+**Practice Assessment:** LC1710 implementation completed with comparator guidance. LC1046 independently implemented after guided reasoning. Further independent heap applications are needed to strengthen retention.
 
 ## Topics and Patterns Practised
 
@@ -89,6 +102,8 @@ DSA/
 | 703 — Kth Largest Element in a Stream | Heap / Priority Queue |
 | 739 — Daily Temperatures | Monotonic Stack |
 | 860 — Lemonade Change | Greedy / State Tracking |
+| 1046 — Last Stone Weight | Heap / Max Heap |
+| 1710 — Maximum Units on a Truck | Greedy / Sorting |
 
 ## Problem-Solving Approach
 
