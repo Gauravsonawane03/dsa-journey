@@ -33,38 +33,36 @@ DSA/
 - Greedy problem-solving and correctness reasoning
 - Time and space complexity analysis
 
-## Recent Progress — December 24, 2026
+## Recent Progress — December 25, 2026
 
-**Greedy Algorithms — Sorting-Based Greedy**
+**Greedy Algorithms — Difference-Based Greedy**
 
-- Studied greedy selection based on maximizing units per available truck slot.
-- Learned custom sorting using a C++ lambda comparator.
-- Understood how to select the maximum possible boxes while respecting remaining truck capacity.
+- Studied greedy decision-making using the cost difference between two choices.
+- Compared brute-force combinations with greedy sorting.
+- Understood how sorting by relative cost differences helps satisfy equal allocation constraints.
 
-**LeetCode 1710 — Maximum Units on a Truck**
+**LeetCode 1029 — Two City Scheduling**
 
-- Implemented descending sorting by units per box.
-- Applied greedy selection to maximize total units.
-- Analysed capacity tracking and early termination.
+- Implemented sorting by `(costA - costB)` in ascending order using a C++ lambda comparator.
+- Assigned the first half of people to City A and the remaining half to City B.
+- Analysed why the greedy choice minimizes total cost.
 - Time Complexity: O(n log n).
-- LeetCode: Accepted (77/77 test cases).
+- Auxiliary Space: O(log n) for sorting.
+- LeetCode: Accepted (50/50 test cases).
 
-**Heap — Max Heap Revision**
+**Arrays — Mathematical Approach (Spaced Revision)**
 
-- Revised max heap operations using C++ `priority_queue`.
-- Practised retrieving and removing the two largest elements.
-- Applied heap operations to repeatedly process the two heaviest stones.
+**LeetCode 268 — Missing Number**
 
-**LeetCode 1046 — Last Stone Weight**
+- Initially identified a sorting-based approach.
+- Derived the mathematical sum approach using the expected range sum and actual array sum.
+- Applied `n * (n + 1) / 2 - actualSum` to find the missing number.
+- Revised `long long`, `1LL` and integer promotion to prevent intermediate integer overflow.
+- Time Complexity: O(n).
+- Auxiliary Space: O(1).
+- LeetCode: Accepted (122/122 test cases).
 
-- Implemented a max heap approach using `priority_queue`.
-- Used `top()`, `pop()` and `push()` to simulate stone collisions.
-- Handled equal and unequal stone weights.
-- Time Complexity: O(n log n).
-- Auxiliary Space: O(n).
-- LeetCode: Accepted (74/74 test cases).
-
-**Practice Assessment:** LC1710 implementation completed with comparator guidance. LC1046 independently implemented after guided reasoning. Further independent heap applications are needed to strengthen retention.
+**Practice Assessment:** LC1029 implemented independently after guided greedy derivation. LC268 mathematical approach developed with hints and implemented with guidance. Both solutions passed all test cases; independent application to fresh variations remains necessary to establish retention.
 
 ## Topics and Patterns Practised
 
@@ -92,6 +90,7 @@ DSA/
 | 215 — Kth Largest Element in an Array | Heap / Priority Queue |
 | 230 — Kth Smallest Element in a BST | BST |
 | 235 — Lowest Common Ancestor of a BST | BST |
+| 268 — Missing Number | Arrays / Mathematics |
 | 347 — Top K Frequent Elements | Heap / Hashing |
 | 450 — Delete Node in a BST | BST |
 | 455 — Assign Cookies | Greedy / Sorting / Two Pointers |
@@ -103,6 +102,7 @@ DSA/
 | 739 — Daily Temperatures | Monotonic Stack |
 | 860 — Lemonade Change | Greedy / State Tracking |
 | 1046 — Last Stone Weight | Heap / Max Heap |
+| 1029 — Two City Scheduling | Greedy / Sorting |
 | 1710 — Maximum Units on a Truck | Greedy / Sorting |
 
 ## Problem-Solving Approach
