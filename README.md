@@ -33,36 +33,22 @@ DSA/
 - Greedy problem-solving and correctness reasoning
 - Time and space complexity analysis
 
-## Recent Progress — December 25, 2026
+## Recent Progress — December 26, 2026
 
-**Greedy Algorithms — Difference-Based Greedy**
+**Greedy Algorithms — Queue Reconstruction**
 
-- Studied greedy decision-making using the cost difference between two choices.
-- Compared brute-force combinations with greedy sorting.
-- Understood how sorting by relative cost differences helps satisfy equal allocation constraints.
+**LeetCode 406 — Queue Reconstruction by Height**
 
-**LeetCode 1029 — Two City Scheduling**
+- Studied queue reconstruction using height and `k` constraints.
+- Derived the greedy strategy: sort by height descending and, for equal heights, by `k` ascending.
+- Reconstructed the queue by inserting each person at index `k`.
+- Understood why processing taller people first preserves previously established conditions.
+- Debugged an invalid insertion caused by incorrect sorting.
+- Time Complexity: O(n²).
+- Auxiliary Space: O(n).
+- LeetCode: Accepted (36/36 test cases).
 
-- Implemented sorting by `(costA - costB)` in ascending order using a C++ lambda comparator.
-- Assigned the first half of people to City A and the remaining half to City B.
-- Analysed why the greedy choice minimizes total cost.
-- Time Complexity: O(n log n).
-- Auxiliary Space: O(log n) for sorting.
-- LeetCode: Accepted (50/50 test cases).
-
-**Arrays — Mathematical Approach (Spaced Revision)**
-
-**LeetCode 268 — Missing Number**
-
-- Initially identified a sorting-based approach.
-- Derived the mathematical sum approach using the expected range sum and actual array sum.
-- Applied `n * (n + 1) / 2 - actualSum` to find the missing number.
-- Revised `long long`, `1LL` and integer promotion to prevent intermediate integer overflow.
-- Time Complexity: O(n).
-- Auxiliary Space: O(1).
-- LeetCode: Accepted (122/122 test cases).
-
-**Practice Assessment:** LC1029 implemented independently after guided greedy derivation. LC268 mathematical approach developed with hints and implemented with guidance. Both solutions passed all test cases; independent application to fresh variations remains necessary to establish retention.
+**Practice Assessment:** Greedy strategy derived with guidance. Implementation completed with debugging assistance. Independent discovery not yet established.
 
 ## Topics and Patterns Practised
 
@@ -92,6 +78,7 @@ DSA/
 | 235 — Lowest Common Ancestor of a BST | BST |
 | 268 — Missing Number | Arrays / Mathematics |
 | 347 — Top K Frequent Elements | Heap / Hashing |
+| 406 — Queue Reconstruction by Height | Greedy / Sorting / Array Insertion |
 | 450 — Delete Node in a BST | BST |
 | 455 — Assign Cookies | Greedy / Sorting / Two Pointers |
 | 503 — Next Greater Element II | Monotonic Stack |
